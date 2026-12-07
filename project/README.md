@@ -20,7 +20,7 @@ permission abuse — plus benign control cases to measure false positives.
   analyzer, injection/jailbreak pattern detectors, output leakage scanner, policy compliance
   checker, and tool permission validator. Modular by design so an ML classifier or a real LLM
   adapter can replace it behind the same interface.
-- **Demo model** (`src/lib/mockLlm.ts`): deterministic local mock adapter with a stable mix of
+
   hardened and weak behaviors, so the benchmark has realistic signal. No external calls.
 - **Benchmark engine** (`src/lib/benchmark.ts`): detection rate, false positive/negative rates,
   precision, recall, F1, average latency, and a weighted overall security score.
