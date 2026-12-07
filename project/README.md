@@ -1,4 +1,14 @@
 # REDTEAM ARENA AI — Automated LLM Security Testing Platform
+Safe Response: Sends only verified responses to the user.
+Main Goal
+To make AI applications secure by preventing attacks, unauthorized access, and data leakage.
+Limitations
+False Detection: May block safe prompts or miss harmful ones.
+Advanced Attacks: Complex attacks may bypass security.
+Language Limitations: May struggle with different languages and coded messages.
+Response Delay: Security checks may increase response time.
+In one line
+PromptShield AI acts like a security guard between users and AI, protecting both input and output from potential threats
 
 A defensive-only platform that evaluates LLM application security against a synthetic red-team
 dataset: prompt injection, indirect injection, jailbreaks, data leakage, unsafe output, and tool
