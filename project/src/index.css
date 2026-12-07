@@ -1,0 +1,48 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    @apply antialiased;
+  }
+  body {
+    @apply bg-navy-950 text-slate-200 font-sans;
+    font-feature-settings: 'tnum' 1;
+  }
+  h1, h2, h3, h4 {
+    @apply text-white font-semibold tracking-tight;
+    line-height: 120%;
+  }
+}
+
+@layer utilities {
+  .card {
+    @apply rounded-xl border border-navy-700/60 bg-navy-900/60 backdrop-blur-sm;
+  }
+  .card-hover {
+    @apply transition-colors duration-200 hover:border-cyan-500/40;
+  }
+  .kpi-value {
+    @apply text-3xl font-bold tracking-tight;
+    line-height: 110%;
+  }
+  .text-glow-cyan {
+    text-shadow: 0 0 24px rgba(34, 211, 238, 0.35);
+  }
+}
+
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+::-webkit-scrollbar-track {
+  background: theme('colors.navy.950');
+}
+::-webkit-scrollbar-thumb {
+  background: theme('colors.navy.600');
+  border-radius: 8px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: theme('colors.navy.500');
+}
